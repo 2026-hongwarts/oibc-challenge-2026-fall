@@ -190,7 +190,7 @@
 │  └─ (기각 기록) features_v2·v4·v5, features_clean, bias_fix, trend_fix, group_model, stack, tune …
 ├─ analysis_lab/           분석 스크립트(F*), 실험 배치(run_*.sh), EDA(eda_v2.ipynb)
 ├─ docs/                   제출 기록, 피처 근거 분석, 계획서, 규정, 점검 문서
-├─ reference/              외부 대회 조사, 설명회 아이디어 정리
+├─ reference/              외부 대회 조사
 └─ outputs/                예측 설정(*.json), 구성(compositions/), 설정값 탐색(tuning/), 공개 시각 기록(*_manifest.csv)
 ```
 

@@ -1,4 +1,4 @@
-"""여러 해 오차로 구성 정하기 (설명회 슬 26 "찾은 구성이 내년에도 통할까? · 연도별 안정성") + 늦게 편입된 큰 발전소 민감도.
+"""여러 해 오차로 구성 정하기 (설명회 슬 26 아이디어) + 늦게 편입된 큰 발전소 민감도.
 
     python src_tools/composition_multiyear.py --preds E12-10cx2
         → 검증 표, outputs/compositions/{이름}_my.csv (세 해 오차로 정한 구성)

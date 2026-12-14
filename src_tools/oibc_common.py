@@ -165,7 +165,7 @@ def local_search(R: np.ndarray, w: np.ndarray, x0: np.ndarray, cap: np.ndarray,
 def swap_search(R: np.ndarray, w: np.ndarray, x0: np.ndarray, cap: np.ndarray,
                 min_frac: float = CAP_MIN_FRAC, max_iter: int = 300) -> np.ndarray:
     """1개 옮기기(local_search)에 G1 발전소 i ↔ G2 발전소 j 맞바꾸기(1:1 교환)를 번갈아 더한다(용량 하한 유지).
-    설명회 슬 26 "교환(swap) 탐색 · 탐색 중에도 제약을 지키는 방법". 구성이 용량 경계(한 묶음 ≈ 20,000kW)에 붙으면
+    설명회 슬 26 아이디어. 구성이 용량 경계(한 묶음 ≈ 20,000kW)에 붙으면
     1개 옮기기는 한 방향으로만 움직일 수 있어 멈추는데, 맞바꾸기는 용량을 거의 유지한 채 계속 움직일 수 있다."""
     x = local_search(R, w, x0, cap, min_frac)
     tot = cap.sum()

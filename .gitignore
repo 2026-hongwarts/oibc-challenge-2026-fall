@@ -9,3 +9,6 @@ outputs/eda/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# 다운로드가 금지된 설명회 슬라이드의 원문 인용·링크는 올리지 않는다
+reference/설명회_아이디어.md
